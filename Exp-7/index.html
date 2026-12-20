@@ -1,77 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Simple Navigation Menu</title>
-    <style>
-        header {
-    display: block;
-    text-align: center;
-    background-color: lightgray;
-    padding: 10px;
-}
-
-header span {
-    display: inline;
-    color: red;
-}
-
-.inline-block-menu {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    background-color: lightblue;
-}
-
-.inline-block-menu li {
-    display: inline-block;
-    margin-right: 10px;
-}
-
-.inline-block-menu a {
-    display: block;
-    padding: 10px;
-    text-decoration: none;
-    color: black;
-}
-
-.float-menu li {
-    float: left;
-    margin-right: 10px;
-}
-
-.float-menu a {
-    display: block;
-    padding: 10px;
-    text-decoration: none;
-    color: black;
-}
-
-.clear {
-    clear: both;
-}
-    </style>
+    <title>Navigation Menu</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <nav class="inline-block-menu"aria-label="Main navigation">
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Contact</a></li>
-            </ul>
-        </nav>
-        <nav class="float-menu"aria-label="User navigation">
-            <ul>
-                <li><a href="#">Dashboard</a></li>
-                <li><a href="#">Profile</a></li>
-                <li><a href="#">Messages</a></li>
-                <li><a href="#">Logout</a></li>
-            </ul>
-            <div class="clear"></div>
-        </nav>
+        <h3>My Website Navigation</h3>
     </header>
+    <div class="menu">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+    <div class="dashboard">
+        <a href="#">Dashboard</a>
+        <a href="#">Profile</a>
+        <a href="#">Messages</a>
+        <a href="#">Logout</a>
+    </div>
+    <div class="clear"></div>
 </body>
 </html>
