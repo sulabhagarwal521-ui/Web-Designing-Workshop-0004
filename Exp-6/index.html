@@ -1,66 +1,85 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Experiment-06</title>
+    <title>E-commerce Product Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 22px;
+        }
+
+        .product {
+            width: 300px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+
+        .product img {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            background-color: #f5f5f5;
+        }
+
+        h3 {
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        p {
+            font-size: 12px;
+            color: gray;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #0875d1;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
 </head>
-<link rel="stylesheet" href="style.css">
-<style>
-    .container{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-.box2{
-border: 2px solid black;
-width: 300px;
-height: 450px;
-display: flex;
-flex-direction: column;
-/* justify-content: center; */
-align-items: center;
-padding: 10px;
-background-color: rgb(147, 103, 189);
-}
-.box2 img{
-        filter: drop-shadow(5px 5px 10px black);
-}
-.buy-btn{
-    border: 2px solid black;
-    width: 100px;
-    height: 50px;
-    border-radius: 30px;
-    background-color: blueviolet;
-    display: flex;
-    justify-content: center;
-    margin-top: auto;
-    
-}
-.buy-btn p{
-    display: flex;
-    justify-content: center;
-}
-.buy-btn:hover{
-    background-color: rgb(71, 5, 133);
-}
-</style>
+
 <body>
-    <div class="container">
-        <div class="box1">
-            <h1>My E-commerce Store</h1>
-        </div>
-        <div class="box2">
-<img width="200" src="https://static.vecteezy.com/system/resources/thumbnails/035/575/248/small_2x/navy-blue-t-shirt-mockup-free-png.png" alt="">
-<h3>PREMIUM STYLE</h3>
-<SPAN>LOOK GOOD.</SPAN>
-<h3>Feel Good.</h3>
-<p>Comfort meets fashion</p>
-<div class="buy-btn">
-    <p>BUY NOW</p> 
-</div>
-        </div>
+
+    <header>ShopEasy</header>
+
+    <div class="product">
+
+        <img src="https://www.selectedhomme.in/cdn/shop/files/901890101_g6_310dfb3a-6229-4d63-91d6-aba9e49226eb.jpg?v=1754374569&width=1080"
+             alt="Classic Cotton T-Shirt">
+
+        <h3>Classic Cotton T-Shirt</h3>
+
+        <p>Soft, breathable cotton.
+        Regular fit. Available in multiple colors.</p>
+
+        <p class="price">₹799</p>
+
+        <button>Add to Cart</button>
+
     </div>
+
 </body>
 </html>
